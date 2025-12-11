@@ -1,0 +1,122 @@
+body{background-color: white;
+}
+h1{ 
+   text-align: center;
+   color:aliceblues;
+   text-shadow: 2px 2px 4px black;
+   font-size: 70px;
+}
+.slogan{
+    text-align: center;
+    font-size: 25px;
+    color: #000;
+    
+}
+nav a{
+    background-color:#0078d7;
+    color: white;
+    padding: 15px;
+    margin: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+
+}
+#estoeselinicio{
+    text-align: center;
+    font-size:30px ;
+    
+}
+#esteparrafopertenecealinicio{
+    text-align:center;
+    font-size: 20px;
+
+}
+#nosotros{ 
+    text-align: center;
+    color:#000;
+    
+}
+.nosotros{
+    text-align: center;
+    font-size: 28px;
+    margin-top: 40px;
+
+
+}
+#fotodelaferreteria{
+    width: 100%;
+    height: auto;
+    display: block;
+}
+nav{
+    text-align: center
+}
+footer{text-align: center;padding: 12px;color: #666;font-size: 20px;}
+
+#promo{ text-align: center;
+font-size: 30px;
+color:#000;
+
+}
+
+    
+#listadepromo{
+    text-align: center;
+    padding: 15px;
+}
+#catalogo{
+    text-align: center;
+    font-size: 30px;
+}
+    ul{
+        font-size: 30px;
+        
+    }
+    table{ width: 400px;
+    text-align: center;
+background-color: #666;}
+#GALERIA{
+    text-align: center;
+    font-size: 40px;
+}
+#CONTACTO{
+text-align: center;
+background-color: lightgray;
+color: black;
+font-size: 20px;
+width: 60%;
+margin: 0 auto;
+
+}
+form{ color:chocolate;
+font-family: 'Times New Roman', Times, serif;
+text-align: center;}
+ 
+
+#UBICACION{
+    text-align: center;
+    font-size: 40px;
+}
+header{
+    background-color: beige;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+.ferreteria{
+    background-color:lightgray ;  
+    width: 70%;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+img{
+    width: 30%;
+}
+.catalogo{
+    
+}
+
